@@ -45,3 +45,5 @@ SSH into your Orin Nano
    $ python3 crop_health.py (use either a link to an image or a path to a local file)
 
 ```
+
+video: https://youtu.be/j35hlLHfdNo
