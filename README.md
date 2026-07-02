@@ -9,7 +9,8 @@ This re-trained ResNet-18 model was created on Jetson Nano and trained on a data
 # Running This Project
 
 Make sure that both the Jetson Inference library and Python3 are installed on your Jetson Nano.
-Ollama also has to be installed for the ai integration to work, see: https://www.jetson-ai-lab.com/tutorials/ollama/
+
+**Ollama also has to be installed for the ai integration to work, see: https://www.jetson-ai-lab.com/tutorials/ollama/**
 
 SSH into your Orin Nano
 
